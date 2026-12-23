@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "kaktus",
+  "version": "${version}",
+  "name": "Kaktüs Farm",
+  "description": "Skyblock için kum, ip ve kaktüslü kat kat kaktüs farmı kurar (sandıklardan malzeme alır).",
+  "authors": [
+    "kaktus"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "tr.kaktus.KaktusFarm"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.6",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
